@@ -6,6 +6,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Portfolio de Brian Sablich — Data Analyst & BI y Desarrollador Backend Java. Licenciado en Ciencia de Datos. Python, SQL, Power BI, Java, Spring Boot." />
 
+  <link rel="icon" type="image/svg+xml" href="/img/favicon.svg" />
+  <link rel="canonical" href="https://briansablich.com.ar/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://briansablich.com.ar/" />
+  <meta property="og:title" content="Brian Sablich — Data Analyst &amp; BI · Desarrollador Backend Java" />
+  <meta property="og:description" content="Licenciado en Ciencia de Datos y Técnico en Programación. Data Analyst &amp; BI (Python, SQL, Power BI) y Desarrollador Backend Java (Spring Boot). Buenos Aires." />
+  <meta property="og:image" content="https://briansablich.com.ar/img/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="es_AR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Brian Sablich — Data Analyst &amp; BI · Desarrollador Backend Java" />
+  <meta name="twitter:description" content="Licenciado en Ciencia de Datos y Técnico en Programación. Data Analyst &amp; BI (Python, SQL, Power BI) y Desarrollador Backend Java (Spring Boot). Buenos Aires." />
+  <meta name="twitter:image" content="https://briansablich.com.ar/img/og-image.jpg" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -64,6 +79,7 @@
     .dark .chip-btn:hover { background:rgba(109,40,217,.3); }
     .dark .chip-btn.active { background:#7c3aed; color:white; border-color:#7c3aed; }
     .chip-panel { max-height:0; overflow:hidden; transition:max-height .35s ease,opacity .3s ease,margin .3s ease; opacity:0; margin-top:0; }
+    .chip-panel:not(.open) { padding-top:0 !important; padding-bottom:0 !important; border-width:0 !important; }
     .chip-panel.open { max-height:300px; opacity:1; margin-top:.75rem; }
 
     /* Graduation badge */
@@ -78,19 +94,19 @@
 
 <!-- ===================== SIDEBAR ===================== -->
 <aside id="sidebar" class="hidden md:flex flex-col items-center gap-4 bg-white/90 dark:bg-gray-900/90 backdrop-blur border-r border-violet-100 dark:border-violet-900 px-2 py-5 shadow-sm rounded-r-xl">
-  <a href="https://github.com/briansablich" target="_blank" title="GitHub" class="p-2 rounded-lg hover:bg-violet-50 dark:hover:bg-violet-900/40 text-violet-400 hover:text-violet-600 transition-colors">
+  <a href="https://github.com/briansablich" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub" class="p-2 rounded-lg hover:bg-violet-50 dark:hover:bg-violet-900/40 text-violet-400 hover:text-violet-600 transition-colors">
     <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>
   </a>
-  <a href="https://www.linkedin.com/in/brian-sablich/" target="_blank" title="LinkedIn" class="p-2 rounded-lg hover:bg-violet-50 dark:hover:bg-violet-900/40 text-violet-400 hover:text-violet-600 transition-colors">
+  <a href="https://www.linkedin.com/in/brian-sablich/" target="_blank" title="LinkedIn" aria-label="LinkedIn" class="p-2 rounded-lg hover:bg-violet-50 dark:hover:bg-violet-900/40 text-violet-400 hover:text-violet-600 transition-colors">
     <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg>
   </a>
-  <a href="#contacto" title="Contacto" class="p-2 rounded-lg hover:bg-violet-50 dark:hover:bg-violet-900/40 text-violet-400 hover:text-violet-600 transition-colors">
+  <a href="#contacto" title="Contacto" aria-label="Contacto" class="p-2 rounded-lg hover:bg-violet-50 dark:hover:bg-violet-900/40 text-violet-400 hover:text-violet-600 transition-colors">
     <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path d="M2 2A2 2 0 0 0 .05 3.555L8 8.414l7.95-4.859A2 2 0 0 0 14 2zm-2 9.8V4.698l5.803 3.546zm6.761-2.97-6.57 4.026A2 2 0 0 0 2 14h6.256A4.5 4.5 0 0 1 8 12.5a4.49 4.49 0 0 1 1.606-3.446l-.367-.225L8 9.586zM16 9.671V4.697l-5.803 3.546.338.208A4.5 4.5 0 0 1 12.5 8c1.414 0 2.675.652 3.5 1.671"/><path d="M15.834 12.244c0 1.168-.577 2.025-1.587 2.025-.503 0-1.002-.228-1.12-.648h-.043c-.118.416-.543.643-1.015.643-.77 0-1.259-.542-1.259-1.434v-.529c0-.844.481-1.4 1.26-1.4.585 0 .87.333.953.63h.03v-.568h.905v2.19c0 .272.18.42.411.42.315 0 .639-.415.639-1.39v-.118c0-1.277-.95-2.326-2.484-2.326h-.04c-1.582 0-2.64 1.067-2.64 2.724v.157c0 1.867 1.237 2.654 2.57 2.654h.045c.507 0 .935-.07 1.18-.18v.731c-.219.1-.643.175-1.237.175h-.044C10.438 16 9 14.82 9 12.646v-.214C9 10.36 10.421 9 12.485 9h.035c2.12 0 3.314 1.43 3.314 3.034zm-4.04.21v.227c0 .586.227.8.581.8.31 0 .564-.17.564-.743v-.367c0-.516-.275-.708-.572-.708-.346 0-.573.245-.573.791"/></svg>
   </a>
-  <a href="https://drive.google.com/file/d/1vtfKcJet3DN59Zs2V9OOI2QkHhW9aWzG/view?usp=drive_link" target="_blank" title="CV" class="p-2 rounded-lg hover:bg-violet-50 dark:hover:bg-violet-900/40 text-violet-400 hover:text-violet-600 transition-colors">
+  <a href="https://drive.google.com/file/d/1vtfKcJet3DN59Zs2V9OOI2QkHhW9aWzG/view?usp=drive_link" target="_blank" title="CV" aria-label="CV" class="p-2 rounded-lg hover:bg-violet-50 dark:hover:bg-violet-900/40 text-violet-400 hover:text-violet-600 transition-colors">
     <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path d="M9.293 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.707A1 1 0 0 0 13.707 4L10 .293A1 1 0 0 0 9.293 0M9.5 3.5v-2l3 3h-2a1 1 0 0 1-1-1M11 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0m2 5.755V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-.245S4 12 8 12s5 1.755 5 1.755"/></svg>
   </a>
-  <button id="sidebarCopy" title="Copiar email" class="p-2 rounded-lg hover:bg-violet-50 dark:hover:bg-violet-900/40 text-violet-400 hover:text-violet-600 transition-colors cursor-pointer">
+  <button id="sidebarCopy" title="Copiar email" aria-label="Copiar email" class="p-2 rounded-lg hover:bg-violet-50 dark:hover:bg-violet-900/40 text-violet-400 hover:text-violet-600 transition-colors cursor-pointer">
     <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1z"/><path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0z"/></svg>
   </button>
 </aside>
@@ -145,7 +161,7 @@
   <section id="hero" class="pt-20 pb-16 reveal">
     <div class="flex flex-col sm:flex-row items-center sm:items-start gap-8">
       <div class="shrink-0 w-28 h-28 sm:w-32 sm:h-32 rounded-2xl ring-4 ring-violet-300 dark:ring-violet-700 overflow-hidden shadow-lg">
-        <img src="pngFotoPerfil.png" alt="Foto de perfil de Brian Sablich" class="w-full h-full object-cover" />
+        <img src="img/foto-perfil.webp" alt="Foto de perfil de Brian Sablich" width="512" height="512" class="w-full h-full object-cover" />
       </div>
       <div>
         <p class="font-mono text-violet-500 dark:text-violet-400 text-sm mb-1 tracking-wide" data-i18n="hero_greeting">¡Hola! 👋 Soy</p>
@@ -175,9 +191,9 @@
 
         <div class="mt-6 flex flex-wrap gap-3">
           <a href="https://drive.google.com/file/d/1vtfKcJet3DN59Zs2V9OOI2QkHhW9aWzG/view?usp=drive_link" target="_blank"
-             class="inline-flex items-center gap-2 bg-violet-600 hover:bg-violet-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors shadow-md shadow-violet-200 dark:shadow-violet-900" data-i18n="hero_cv">
+             class="inline-flex items-center gap-2 bg-violet-600 hover:bg-violet-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors shadow-md shadow-violet-200 dark:shadow-violet-900">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M9.293 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.707A1 1 0 0 0 13.707 4L10 .293A1 1 0 0 0 9.293 0M9.5 3.5v-2l3 3h-2a1 1 0 0 1-1-1M11 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0m2 5.755V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-.245S4 12 8 12s5 1.755 5 1.755"/></svg>
-            Ver CV
+            <span data-i18n="hero_cv">Ver CV</span>
           </a>
           <a href="https://github.com/briansablich" target="_blank"
              class="inline-flex items-center gap-2 border border-violet-300 dark:border-violet-700 hover:border-violet-500 text-violet-700 dark:text-violet-300 text-sm font-semibold px-5 py-2.5 rounded-full transition-colors bg-white dark:bg-violet-900/20">
@@ -235,8 +251,9 @@
           <li class="flex gap-2"><span class="text-violet-400 mt-0.5">▸</span><span data-i18n="p0_b3">Análisis exploratorio multivariable para identificar correlaciones entre precio, acceso y seguridad</span></li>
         </ul>
         <a href="https://drive.google.com/drive/folders/15DzI90uqUNX8xGuqpNk3IuYMxsMrHNoJ" target="_blank"
-           class="inline-flex items-center gap-2 text-sm font-semibold text-violet-600 dark:text-violet-300 hover:text-violet-800 dark:hover:text-white border border-violet-200 dark:border-violet-700 hover:border-violet-400 px-4 py-1.5 rounded-full transition-colors bg-violet-50 dark:bg-violet-900/40 hover:bg-violet-100 dark:hover:bg-violet-800/60" data-i18n="btn_repo">
-          Ver carpeta
+           class="inline-flex items-center gap-2 text-sm font-semibold text-violet-600 dark:text-violet-300 hover:text-violet-800 dark:hover:text-white border border-violet-200 dark:border-violet-700 hover:border-violet-400 px-4 py-1.5 rounded-full transition-colors bg-violet-50 dark:bg-violet-900/40 hover:bg-violet-100 dark:hover:bg-violet-800/60">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M.54 3.87.5 3a2 2 0 0 1 2-2h3.672a2 2 0 0 1 1.414.586l.828.828A2 2 0 0 0 9.828 3h3.982a2 2 0 0 1 1.992 2.181l-.637 7A2 2 0 0 1 13.174 14H2.826a2 2 0 0 1-1.991-1.819l-.637-7a2 2 0 0 1 .342-1.31zM2.19 4a1 1 0 0 0-.996 1.09l.637 7a1 1 0 0 0 .995.91h10.348a1 1 0 0 0 .995-.91l.637-7A1 1 0 0 0 13.81 4zm4.69-1.707A1 1 0 0 0 6.172 2H2.5a1 1 0 0 0-1 .981l.006.139q.323-.119.684-.12h5.396z"/></svg>
+          <span data-i18n="btn_folder">Ver carpeta</span>
         </a>
       </article>
 
@@ -255,8 +272,9 @@
           <li class="flex gap-2"><span class="text-violet-400 mt-0.5">▸</span><span data-i18n="p4_b3">Visualización estratégica de indicadores en Power BI con Power Query</span></li>
         </ul>
         <a href="https://colab.research.google.com/drive/1Vufliz1qlYwpxuQlBeFkmO3oMWcWKwZ1?usp=sharing" target="_blank"
-           class="inline-flex items-center gap-2 text-sm font-semibold text-violet-600 dark:text-violet-300 hover:text-violet-800 dark:hover:text-white border border-violet-200 dark:border-violet-700 hover:border-violet-400 px-4 py-1.5 rounded-full transition-colors bg-violet-50 dark:bg-violet-900/40 hover:bg-violet-100 dark:hover:bg-violet-800/60" data-i18n="btn_colab">
-          Ver en Google Colab
+           class="inline-flex items-center gap-2 text-sm font-semibold text-violet-600 dark:text-violet-300 hover:text-violet-800 dark:hover:text-white border border-violet-200 dark:border-violet-700 hover:border-violet-400 px-4 py-1.5 rounded-full transition-colors bg-violet-50 dark:bg-violet-900/40 hover:bg-violet-100 dark:hover:bg-violet-800/60">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M10.478 1.647a.5.5 0 1 0-.956-.294l-4 13a.5.5 0 0 0 .956.294zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0m6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0"/></svg>
+          <span data-i18n="btn_colab">Ver en Google Colab</span>
         </a>
       </article>
 
@@ -575,7 +593,7 @@
 <footer class="border-t border-violet-100 dark:border-violet-900/50 bg-white dark:bg-gray-950 transition-colors">
   <div class="max-w-4xl mx-auto px-6 md:px-10 md:pl-20 py-8 flex flex-col sm:flex-row items-start justify-between gap-6">
     <div>
-      <p class="font-bold text-violet-900 dark:text-violet-100">2026 ® Brian Sablich</p>
+      <p class="font-bold text-violet-900 dark:text-violet-100">© 2026 Brian Sablich</p>
       <button id="footerCopy" class="flex items-center gap-2 text-sm text-violet-400 hover:text-violet-600 dark:hover:text-violet-300 transition-colors mt-1 cursor-pointer">
         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1z"/><path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0z"/></svg>
         briansablich@gmail.com
@@ -598,7 +616,7 @@
   </div>
 </footer>
 
-<button id="btnTop" title="Volver arriba" class="w-11 h-11 bg-violet-600 hover:bg-violet-700 text-white rounded-full shadow-lg flex items-center justify-center transition-colors">
+<button id="btnTop" title="Volver arriba" aria-label="Volver arriba" class="w-11 h-11 bg-violet-600 hover:bg-violet-700 text-white rounded-full shadow-lg flex items-center justify-center transition-colors">
   <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
 </button>
 
@@ -627,7 +645,7 @@ const i18n = {
     p5_title:'Sistema de Gestión de Traslados', p5_badge:'Proyecto real · En desarrollo', p5_b1:'Backend para gestionar los viajes de múltiples empresas clientes y viajes particulares', p5_b2:'Modelado de viajes, choferes, vehículos, clientes, facturas asociadas y comisiones', p5_b3:'Autenticación con JWT y control de acceso por roles de usuario', p5_b4:'Desarrollo asistido por IA (Claude Code), con diseño, revisión y decisiones de arquitectura propias', p5_private:'Código privado: va a producción. Puedo mostrarlo en una entrevista.',
     p1_title:'Clínica Veterinaria', p1_b1:'API REST con Spring Boot para la gestión de pacientes y consultas', p1_b2:'Persistencia con Hibernate / JPA sobre MySQL y aplicación contenerizada con Docker', p1_b3:'Endpoints probados con Postman y frontend en Angular que consume la API',
     p3_title:'Sistema de Gestión de Transporte', team3:'Full-stack colaborativo · Equipo de 3', p3_b1:'Centralización logística de agencias de transporte: flotas, clientes y viajes', p3_b2:'Roles de seguridad para administradores y choferes con integridad referencial en SQL Server', p3_b3:'Visualización de rutas georreferenciadas',
-    btn_repo:'Ver repositorio', btn_colab:'Ver en Google Colab', btn_backend:'Repo backend', btn_frontend:'Repo frontend',
+    btn_repo:'Ver repositorio', btn_folder:'Ver carpeta', btn_colab:'Ver en Google Colab', btn_backend:'Repo backend', btn_frontend:'Repo frontend',
     edu1_year:'2025 – 2026 · Egresado · Título en trámite', edu1_title:'Licenciatura en Ciencia de Datos', edu1_type:'Ciclo de Complementación Curricular · articulado con la Tecnicatura en Programación (UTN)',
     edu1_subjects:'Materias: Business Intelligence · Data Mining · Sistemas Expertos · Árboles de Decisión · Storytelling con datos · Power BI · Estadística aplicada · Bases de datos avanzadas',
     edu3_year:'2022 – 2024 · Graduado', edu3_title:'Tecnicatura Universitaria en Programación',
@@ -670,12 +688,12 @@ const i18n = {
     p5_title:'Trip Management System', p5_badge:'Real project · In progress', p5_b1:'Backend to manage trips for multiple client companies and private rides', p5_b2:'Data model for trips, drivers, vehicles, clients, related invoices and commissions', p5_b3:'JWT authentication and role-based access control', p5_b4:'AI-assisted development (Claude Code), with my own design, code review and architecture decisions', p5_private:'Private code: headed to production. Happy to walk through it in an interview.',
     p1_title:'Veterinary Clinic', p1_b1:'Spring Boot REST API for managing patients and appointments', p1_b2:'Persistence with Hibernate / JPA on MySQL, containerized with Docker', p1_b3:'Endpoints tested with Postman and an Angular frontend consuming the API',
     p3_title:'Transport Management System', team3:'Collaborative full-stack · Team of 3', p3_b1:'Logistics centralization for transport agencies: fleets, clients and trips', p3_b2:'Security roles for admins and drivers with referential integrity in SQL Server', p3_b3:'Georeferenced route visualization',
-    btn_repo:'View repository', btn_colab:'Open in Google Colab', btn_backend:'Backend repo', btn_frontend:'Frontend repo',
+    btn_repo:'View repository', btn_folder:'View folder', btn_colab:'Open in Google Colab', btn_backend:'Backend repo', btn_frontend:'Frontend repo',
     edu1_year:'2025 – 2026 · Graduated · Diploma in process', edu1_title:"Bachelor's in Data Science", edu1_type:'Degree completion program · builds on the University Technical Degree in Programming (UTN)',
     edu1_subjects:'Subjects: Business Intelligence · Data Mining · Expert Systems · Decision Trees · Data Storytelling · Power BI · Applied Statistics · Advanced Databases',
     edu3_year:'2022 – 2024 · Graduate', edu3_title:'University Technical Degree in Programming',
     edu4_year:'2015 – 2019 · Not completed', edu4_title:"Bachelor's in Geography",
-    cert0_title:'Storytelling & comunication', cert1_title:'API Development with SpringBoot', cert2_title:'Google Cloud Computing Foundations: Cloud Computing Fundamentals', cert3_title:'JavaScript Programming', cert4_title:'FullStack Web Programming Diploma', cert5_title: 'Spring Security',
+    cert0_title:'Soft Skills: Communication', cert1_title:'API Development with SpringBoot', cert2_title:'Google Cloud Computing Foundations: Cloud Computing Fundamentals', cert3_title:'JavaScript Programming', cert4_title:'FullStack Web Programming Diploma', cert5_title: 'Spring Security',
     cert5_sub: 'TodoCode Academy · SpringBoot · Security with Spring Security',
     cert0_sub: 'Academia Comunica by Mai Pistinari · Storytelling & Communication',
     cert1_sub: 'TodoCode Academy · Backend & APIs',
