@@ -10,7 +10,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
-  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -50,8 +49,6 @@
     .project-card { transition:transform .25s,box-shadow .25s; }
     .project-card:hover { transform:translateY(-4px); box-shadow:0 12px 32px rgba(124,58,237,.16); }
 
-    input:focus, textarea:focus { outline:none; border-color:#7c3aed; box-shadow:0 0 0 3px rgba(124,58,237,.12); }
-
     .toggle-track { width:40px; height:22px; border-radius:999px; position:relative; cursor:pointer; transition:background .3s; display:inline-block; flex-shrink:0; }
     .toggle-track input { display:none; }
     .toggle-thumb { position:absolute; top:3px; left:3px; width:16px; height:16px; border-radius:50%; background:white; transition:transform .25s; box-shadow:0 1px 3px rgba(0,0,0,.25); }
@@ -73,8 +70,6 @@
     .grad-badge { display:inline-flex; align-items:center; gap:6px; background:linear-gradient(135deg,#7c3aed,#6d28d9); color:white; font-size:.7rem; font-weight:700; padding:3px 10px; border-radius:999px; letter-spacing:.04em; animation:pulse-badge 2.5s ease-in-out infinite; }
     @keyframes pulse-badge { 0%,100%{box-shadow:0 0 0 0 rgba(124,58,237,.4);} 50%{box-shadow:0 0 0 6px rgba(124,58,237,0);} }
 
-    #formSuccess, #formError { display:none; }
-    #formSuccess.show, #formError.show { display:flex; }
     .cert-item { transition:background .2s; }
   </style>
 </head>
@@ -159,7 +154,7 @@
 
         <!-- Graduation badge -->
         <div class="mt-3">
-          <span class="grad-badge" data-i18n="grad_badge">🎓 Lic. Ciencia de Datos · Egreso dic. 2026</span>
+          <span class="grad-badge" data-i18n="grad_badge">🎓 Lic. en Ciencia de Datos · Egresado dic. 2026</span>
         </div>
 
         <div class="mt-4 flex flex-wrap gap-2">
@@ -196,8 +191,8 @@
     <h3 class="text-2xl font-bold text-violet-900 dark:text-violet-100 mb-6 section-title" data-i18n="s_profile">Perfil Profesional</h3>
 
     <p class="text-violet-800 dark:text-violet-200 leading-relaxed text-base mb-4" data-i18n="profile_p1">
-      Soy <strong>Brian Sablich</strong>, de Capital Federal, Argentina. Próximo a graduarme como <strong>Licenciado en Ciencia de Datos
-         (UNICABA, dic 2026)</strong>, con base técnica sólida en Programación (UTN). Mi perfil integra análisis de datos, 
+      Soy <strong>Brian Sablich</strong>, de Capital Federal, Argentina. <strong>Licenciado en Ciencia de Datos
+         (UNICABA, dic. 2026)</strong> y Técnico Universitario en Programación (UTN). Mi perfil integra análisis de datos, 
          modelado predictivo y visualización estratégica con competencias en desarrollo backend, lo que me permite abordar
           problemas de negocio tanto desde la lógica del dato como desde la arquitectura del sistema.
     </p>
@@ -410,11 +405,12 @@
       <div class="relative">
         <span class="absolute -left-[1.4rem] top-1.5 w-4 h-4 rounded-full bg-violet-600 border-2 border-white dark:border-gray-950 shadow ring-2 ring-violet-200 dark:ring-violet-700"></span>
         <div class="flex flex-wrap items-center gap-2 mb-0.5">
-          <p class="text-xs font-mono text-violet-500 dark:text-violet-400" data-i18n="edu1_year">2025 – dic. 2026 · En curso · Último cuatrimestre</p>
-          <span class="grad-badge text-xs" data-i18n="grad_soon">🎓 Egreso dic. 2026</span>
+          <p class="text-xs font-mono text-violet-500 dark:text-violet-400" data-i18n="edu1_year">2025 – 2026 · Egresado · Título en trámite</p>
+          <span class="grad-badge text-xs" data-i18n="grad_soon">🎓 Egresado dic. 2026</span>
         </div>
         <h4 class="font-bold text-violet-900 dark:text-violet-100" data-i18n="edu1_title">Licenciatura en Ciencia de Datos</h4>
-        <p class="text-sm text-violet-500 dark:text-violet-400 italic mb-1">Universidad de la Ciudad de Buenos Aires (UNICABA) · CABA, Argentina</p>
+        <p class="text-sm text-violet-500 dark:text-violet-400 italic">Universidad de la Ciudad de Buenos Aires (UNICABA) · CABA, Argentina</p>
+        <p class="text-xs font-medium text-violet-600 dark:text-violet-300 mt-1 mb-1" data-i18n="edu1_type">Ciclo de Complementación Curricular · articulado con la Tecnicatura en Programación (UTN)</p>
         <p class="text-xs text-violet-500 dark:text-violet-500 leading-relaxed" data-i18n="edu1_subjects">
           Materias: Business Intelligence · Data Mining · Sistemas Expertos · Árboles de Decisión · Storytelling con datos · Power BI · Estadística aplicada · Bases de datos avanzadas
         </p>
@@ -486,8 +482,8 @@
         <div class="flex items-center gap-3">
           <span class="w-2 h-8 rounded-full bg-violet-700 shrink-0"></span>
           <div>
-            <p class="font-semibold text-violet-900 dark:text-violet-100 text-sm leading-tight" data-i18n="cert2_title">Google Cloud Computing &amp; Digital Leader</p>
-            <p class="text-xs text-violet-400 dark:text-violet-500 mt-0.5" data-i18n="cert2_sub">Google Cloud Skills Boost · Infraestructura y Fundamentos Cloud</p>
+            <p class="font-semibold text-violet-900 dark:text-violet-100 text-sm leading-tight" data-i18n="cert2_title">Google Cloud Computing Foundations: Cloud Computing Fundamentals</p>
+            <p class="text-xs text-violet-400 dark:text-violet-500 mt-0.5" data-i18n="cert2_sub">Google Skills · Insignia de curso con laboratorios prácticos</p>
           </div>
         </div>
         <span class="shrink-0 bg-violet-100 dark:bg-violet-900/60 text-violet-600 dark:text-violet-400 text-xs font-bold px-2.5 py-1 rounded-full">2024</span>
@@ -525,8 +521,8 @@
       <div class="bg-gradient-to-r from-violet-600 to-violet-800 px-6 py-5">
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h4 class="font-bold text-white text-lg" data-i18n="exp_title">Responsable de Flota &amp; Gestión Operativa</h4>
-            <p class="text-violet-200 text-sm mt-0.5" data-i18n="exp_sub">Transporte Privado — Conductor &amp; Gestión de Flota</p>
+            <h4 class="font-bold text-white text-lg" data-i18n="exp_title">Conductor Independiente — Transporte de Pasajeros</h4>
+            <p class="text-violet-200 text-sm mt-0.5" data-i18n="exp_sub">Taxi · CABA · Trabajo autónomo</p>
           </div>
           <span class="bg-white/20 text-white text-xs font-semibold px-3 py-1.5 rounded-full backdrop-blur-sm" data-i18n="exp_years">2014 – Actualidad · +10 años</span>
         </div>
@@ -534,34 +530,24 @@
       <div class="px-6 py-6">
         <div class="grid sm:grid-cols-2 gap-6">
           <div>
-            <p class="text-xs font-mono text-violet-500 dark:text-violet-400 uppercase tracking-wider mb-3" data-i18n="exp_col1">Conducción &amp; Operaciones</p>
+            <p class="text-xs font-mono text-violet-500 dark:text-violet-400 uppercase tracking-wider mb-3" data-i18n="exp_col1">Operación</p>
             <ul class="space-y-2 text-sm text-violet-800 dark:text-violet-300">
-              <li class="flex gap-2"><span class="text-violet-400 mt-0.5 shrink-0">▸</span><span data-i18n="exp_op1">Conducción de taxi en CABA con manejo activo de la relación con pasajeros</span></li>
-              <li class="flex gap-2"><span class="text-violet-400 mt-0.5 shrink-0">▸</span><span data-i18n="exp_op2">Coordinación y supervisión de flota de vehículos y conductores</span></li>
-              <li class="flex gap-2"><span class="text-violet-400 mt-0.5 shrink-0">▸</span><span data-i18n="exp_op3">Gestión de rutas, turnos y disponibilidad operativa diaria</span></li>
-              <li class="flex gap-2"><span class="text-violet-400 mt-0.5 shrink-0">▸</span><span data-i18n="exp_op4">Control de mantenimiento preventivo y correctivo de unidades</span></li>
+              <li class="flex gap-2"><span class="text-violet-400 mt-0.5 shrink-0">▸</span><span data-i18n="exp_op1">Atención a pasajeros y organización diaria de turnos, recorridos y disponibilidad</span></li>
+              <li class="flex gap-2"><span class="text-violet-400 mt-0.5 shrink-0">▸</span><span data-i18n="exp_op2">Coordinación ocasional de viajes derivados a otros conductores</span></li>
+              <li class="flex gap-2"><span class="text-violet-400 mt-0.5 shrink-0">▸</span><span data-i18n="exp_op3">Planificación del mantenimiento preventivo y correctivo de la unidad</span></li>
+              <li class="flex gap-2"><span class="text-violet-400 mt-0.5 shrink-0">▸</span><span data-i18n="exp_op4">Gestión de documentación legal y habilitaciones del vehículo</span></li>
             </ul>
           </div>
           <div>
-            <p class="text-xs font-mono text-violet-500 dark:text-violet-400 uppercase tracking-wider mb-3" data-i18n="exp_col2">Administración &amp; Análisis</p>
+            <p class="text-xs font-mono text-violet-500 dark:text-violet-400 uppercase tracking-wider mb-3" data-i18n="exp_col2">Administración &amp; Datos</p>
             <ul class="space-y-2 text-sm text-violet-800 dark:text-violet-300">
-              <li class="flex gap-2"><span class="text-violet-400 mt-0.5 shrink-0">▸</span><span data-i18n="exp_adm1">Control de ingresos, egresos y análisis de rentabilidad con métricas operativas</span></li>
-              <li class="flex gap-2"><span class="text-violet-400 mt-0.5 shrink-0">▸</span><span data-i18n="exp_adm2">Gestión de documentación legal y habilitaciones vehiculares</span></li>
-              <li class="flex gap-2"><span class="text-violet-400 mt-0.5 shrink-0">▸</span><span data-i18n="exp_adm3">Negociación con proveedores y relaciones con clientes clave</span></li>
-              <li class="flex gap-2"><span class="text-violet-400 mt-0.5 shrink-0">▸</span><span data-i18n="exp_adm4">Seguimiento de KPIs operativos con Excel para optimización de rentabilidad</span></li>
+              <li class="flex gap-2"><span class="text-violet-400 mt-0.5 shrink-0">▸</span><span data-i18n="exp_adm1">Registro de ingresos y gastos para controlar la rentabilidad de la actividad</span></li>
+              <li class="flex gap-2"><span class="text-violet-400 mt-0.5 shrink-0">▸</span><span data-i18n="exp_adm2">Seguimiento de métricas operativas en Excel para decidir horarios y reducir costos</span></li>
             </ul>
           </div>
         </div>
         <div class="mt-5 pt-5 border-t border-violet-100 dark:border-violet-800">
-          <p class="text-xs font-mono text-violet-400 dark:text-violet-500 uppercase tracking-wider mb-3" data-i18n="exp_soft">Habilidades transversales</p>
-          <div class="flex flex-wrap gap-2">
-            <span class="bg-violet-50 dark:bg-violet-900/40 text-violet-700 dark:text-violet-300 border border-violet-200 dark:border-violet-700 text-xs font-medium px-3 py-1 rounded-full" data-i18n="sk_s1">Liderazgo</span>
-            <span class="bg-violet-50 dark:bg-violet-900/40 text-violet-700 dark:text-violet-300 border border-violet-200 dark:border-violet-700 text-xs font-medium px-3 py-1 rounded-full" data-i18n="sk_s2">Decisiones bajo presión</span>
-            <span class="bg-violet-50 dark:bg-violet-900/40 text-violet-700 dark:text-violet-300 border border-violet-200 dark:border-violet-700 text-xs font-medium px-3 py-1 rounded-full" data-i18n="sk_s3">Resolución de conflictos</span>
-            <span class="bg-violet-50 dark:bg-violet-900/40 text-violet-700 dark:text-violet-300 border border-violet-200 dark:border-violet-700 text-xs font-medium px-3 py-1 rounded-full" data-i18n="sk_s4">Negociación</span>
-            <span class="bg-violet-50 dark:bg-violet-900/40 text-violet-700 dark:text-violet-300 border border-violet-200 dark:border-violet-700 text-xs font-medium px-3 py-1 rounded-full" data-i18n="sk_s5">Planificación estratégica</span>
-            <span class="bg-violet-50 dark:bg-violet-900/40 text-violet-700 dark:text-violet-300 border border-violet-200 dark:border-violet-700 text-xs font-medium px-3 py-1 rounded-full" data-i18n="sk_s6">Trabajo autónomo</span>
-          </div>
+          <p class="text-sm text-violet-700 dark:text-violet-300 leading-relaxed" data-i18n="exp_note">Sostuve este trabajo en paralelo a mi formación: completé la Tecnicatura en Programación (UTN) y la Licenciatura en Ciencia de Datos (UNICABA) mientras trabajaba.</p>
         </div>
       </div>
     </div>
@@ -571,41 +557,26 @@
   <section id="contacto" class="py-12 border-t border-violet-100 dark:border-violet-900/50 reveal">
     <h2 class="text-xs font-mono uppercase tracking-widest text-violet-500 dark:text-violet-400 mb-1">06 —</h2>
     <h3 class="text-2xl font-bold text-violet-900 dark:text-violet-100 mb-2 section-title" data-i18n="s_contact">¿Hablamos?</h3>
-    <p class="text-violet-600 dark:text-violet-400 text-sm mb-8" data-i18n="contact_sub">Estoy abierto a propuestas laborales, colaboraciones y feedback. ¡Escribime!</p>
+    <p class="text-violet-600 dark:text-violet-400 text-sm mb-8" data-i18n="contact_sub">Estoy abierto a propuestas laborales. Escribime por email o LinkedIn y te respondo a la brevedad.</p>
     <div class="bg-white dark:bg-violet-950/60 border border-violet-100 dark:border-violet-800 rounded-2xl shadow-sm p-6 sm:p-8">
-      <div id="contactForm">
-        <div class="grid sm:grid-cols-2 gap-5 mb-5">
-          <div>
-            <label class="block text-xs font-semibold text-violet-500 dark:text-violet-400 uppercase tracking-wide mb-1.5" for="f_email" data-i18n="f_email">Email</label>
-            <input type="email" id="f_email" required class="w-full border border-violet-200 dark:border-violet-700 rounded-xl px-4 py-2.5 text-sm text-violet-900 dark:text-violet-100 bg-violet-50/50 dark:bg-violet-900/30 transition-all placeholder-violet-300 dark:placeholder-violet-600" data-i18n-ph="ph_email" placeholder="tu@email.com" />
-          </div>
-          <div>
-            <label class="block text-xs font-semibold text-violet-500 dark:text-violet-400 uppercase tracking-wide mb-1.5" for="f_name" data-i18n="f_name">Nombre</label>
-            <input type="text" id="f_name" required class="w-full border border-violet-200 dark:border-violet-700 rounded-xl px-4 py-2.5 text-sm text-violet-900 dark:text-violet-100 bg-violet-50/50 dark:bg-violet-900/30 transition-all placeholder-violet-300 dark:placeholder-violet-600" data-i18n-ph="ph_name" placeholder="Tu nombre" />
-          </div>
-        </div>
-        <div class="mb-5">
-          <label class="block text-xs font-semibold text-violet-500 dark:text-violet-400 uppercase tracking-wide mb-1.5" for="f_subject" data-i18n="f_subject">Asunto</label>
-          <input type="text" id="f_subject" required class="w-full border border-violet-200 dark:border-violet-700 rounded-xl px-4 py-2.5 text-sm text-violet-900 dark:text-violet-100 bg-violet-50/50 dark:bg-violet-900/30 transition-all placeholder-violet-300 dark:placeholder-violet-600" data-i18n-ph="ph_subject" placeholder="¿De qué querés hablar?" />
-        </div>
-        <div class="mb-5">
-          <label class="block text-xs font-semibold text-violet-500 dark:text-violet-400 uppercase tracking-wide mb-1.5" for="f_message" data-i18n="f_message">Mensaje</label>
-          <textarea id="f_message" rows="4" required class="w-full border border-violet-200 dark:border-violet-700 rounded-xl px-4 py-2.5 text-sm text-violet-900 dark:text-violet-100 bg-violet-50/50 dark:bg-violet-900/30 transition-all resize-none placeholder-violet-300 dark:placeholder-violet-600" data-i18n-ph="ph_message" placeholder="Escribí tu mensaje acá..."></textarea>
-        </div>
-        <button id="sendBtn" type="button" class="w-full sm:w-auto bg-violet-600 hover:bg-violet-700 disabled:opacity-60 disabled:cursor-not-allowed text-white text-sm font-semibold px-8 py-3 rounded-full transition-colors shadow-md shadow-violet-200 dark:shadow-violet-900 flex items-center gap-2" data-i18n="f_send">Enviar mensaje</button>
+      <p class="font-mono text-violet-900 dark:text-violet-100 text-base sm:text-lg font-medium mb-5 break-all">briansablich@gmail.com</p>
+      <div class="flex flex-wrap gap-3">
+        <a href="mailto:briansablich@gmail.com"
+           class="inline-flex items-center gap-2 bg-violet-600 hover:bg-violet-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors shadow-md shadow-violet-200 dark:shadow-violet-900">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/></svg>
+          <span data-i18n="c_mail">Enviar email</span>
+        </a>
+        <button id="copyEmailForm" type="button"
+           class="inline-flex items-center gap-2 border border-violet-300 dark:border-violet-700 hover:border-violet-500 text-violet-700 dark:text-violet-300 text-sm font-semibold px-5 py-2.5 rounded-full transition-colors bg-white dark:bg-violet-900/20 cursor-pointer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1z"/><path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0z"/></svg>
+          <span data-i18n="c_copy">Copiar email</span>
+        </button>
+        <a href="https://www.linkedin.com/in/brian-sablich/" target="_blank"
+           class="inline-flex items-center gap-2 border border-violet-300 dark:border-violet-700 hover:border-violet-500 text-violet-700 dark:text-violet-300 text-sm font-semibold px-5 py-2.5 rounded-full transition-colors bg-white dark:bg-violet-900/20">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg>
+          LinkedIn
+        </a>
       </div>
-      <div id="formSuccess" class="items-center gap-3 bg-violet-50 dark:bg-violet-900/40 border border-violet-200 dark:border-violet-700 rounded-xl px-5 py-4 mt-2">
-        <span class="text-2xl">✅</span>
-        <p class="text-sm text-violet-800 dark:text-violet-200 font-medium" data-i18n="form_ok">¡Mensaje enviado! Te respondo pronto.</p>
-      </div>
-      <div id="formError" class="items-center gap-3 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-700 rounded-xl px-5 py-4 mt-2">
-        <span class="text-2xl">❌</span>
-        <p class="text-sm text-red-700 dark:text-red-300 font-medium" data-i18n="form_err">Algo salió mal. Intentá de nuevo o escribime a briansablich@gmail.com</p>
-      </div>
-      <p class="mt-4 text-xs text-violet-400 dark:text-violet-500 text-center">
-        <span data-i18n="contact_or">O escribime directo a</span>
-        <button id="copyEmailForm" class="text-violet-600 dark:text-violet-400 hover:underline ml-1 cursor-pointer font-medium">briansablich@gmail.com</button>
-      </p>
     </div>
   </section>
 
@@ -646,18 +617,16 @@
 
 <!-- ===================== JS ===================== -->
 <script>
-(function(){ try{ emailjs.init({publicKey:'YOUR_PUBLIC_KEY'}); }catch(e){} })();
-
 const i18n = {
   es:{
     nav_perfil:'Perfil', nav_skills:'Habilidades', nav_projects:'Proyectos', nav_education:'Formación', nav_exp:'Experiencia', nav_contact:'Contacto',
     hero_greeting:'¡Hola! 👋 Soy', hero_title:'Científico de Datos & Desarrollador Backend', hero_location:'📍 Buenos Aires, Argentina', hero_cv:'Ver CV',
-    grad_badge:'🎓 Lic. Ciencia de Datos · Egreso dic. 2026', grad_soon:'🎓 Egreso dic. 2026',
+    grad_badge:'🎓 Lic. en Ciencia de Datos · Egresado dic. 2026', grad_soon:'🎓 Egresado dic. 2026',
     s_profile:'Perfil Profesional', s_skills:'Habilidades Técnicas', s_projects:'Proyectos Destacados', s_education:'Educación & Certificaciones', s_certs:'Cursos & Certificaciones', s_exp:'Experiencia', s_contact:'¿Hablamos?',
-    contact_sub:'Estoy abierto a propuestas laborales, colaboraciones y feedback. ¡Escribime!',
+    contact_sub:'Estoy abierto a propuestas laborales. Escribime por email o LinkedIn y te respondo a la brevedad.',
     sk_data:'Ciencia de Datos & Análisis', sk_db:'Bases de Datos', sk_backend:'Desarrollo Backend', sk_devops:'Herramientas & Plataformas',
     chip_path:'Camino', chip_change:'Cambio', chip_goal:'Objetivo', chip_about:'+Sobre mí',
-    profile_p1:'Soy <strong>Brian Sablich</strong>, de Capital Federal, Argentina. Próximo a graduarme como <strong>Licenciado en Ciencia de Datos (UNICABA, dic. 2026)</strong>, con base técnica sólida en Programación (UTN). Mi perfil integra análisis de datos, modelado predictivo y visualización estratégica con competencias en desarrollo backend, lo que me permite abordar problemas de negocio tanto desde la lógica del dato como desde la arquitectura del sistema.',
+    profile_p1:'Soy <strong>Brian Sablich</strong>, de Capital Federal, Argentina. <strong>Licenciado en Ciencia de Datos (UNICABA, dic. 2026)</strong> y Técnico Universitario en Programación (UTN). Mi perfil integra análisis de datos, modelado predictivo y visualización estratégica con competencias en desarrollo backend, lo que me permite abordar problemas de negocio tanto desde la lógica del dato como desde la arquitectura del sistema.',
     profile_p2:'Formado en <strong>Business Intelligence, Data Mining, Sistemas Expertos, Árboles de Decisión y Storytelling con datos</strong>. Con experiencia aplicada en Python, SQL y pipelines ETL, y competencias en desarrollo backend con Java y Spring Boot.',
     profile_p3:'Mi trayectoria arrancó en la Licenciatura en Geografía (UBA), donde desarrollé pensamiento analítico y criterio. La programación irrumpió como una revelación: lo que empezó como curiosidad se convirtió en carrera. Hoy fusiono mi pasado analítico con mi presente técnico, comprometido con la mejora continua.',
     panel_camino:'Mi trayectoria comenzó en la Licenciatura en Geografía de la UBA. Durante esos años, desarrollé una mirada analítica sobre el entorno y adquirí la disciplina necesaria para el estudio académico. Sin embargo, mi búsqueda de soluciones más dinámicas y técnicas me llevó a descubrir un nuevo horizonte.',
@@ -671,44 +640,39 @@ const i18n = {
     p3_title:'Sistema de Gestión de Transporte', team3:'Equipo · 3 personas', p3_b1:'Centralización logística de agencias de transporte: flotas, clientes y viajes', p3_b2:'Roles de seguridad para administradores y choferes con integridad referencial en SQL Server', p3_b3:'Visualización de rutas georreferenciadas y seguimiento en tiempo real',
     p6_title:'Portfolio Personal', individual:'Individual', p6_b1:'Presencia digital construida integralmente con HTML, CSS y JavaScript', p6_b2:'Despliegue en Vercel con configuración de DNS para dominio personalizado', p6_b3:'Migración y rediseño completo a Tailwind CSS — versión actual',
     btn_repo:'Ver repositorio', btn_colab:'Ver en Google Colab',
-    edu1_year:'2025 – dic. 2026 · En curso · Último cuatrimestre', edu1_title:'Licenciatura en Ciencia de Datos',
+    edu1_year:'2025 – 2026 · Egresado · Título en trámite', edu1_title:'Licenciatura en Ciencia de Datos', edu1_type:'Ciclo de Complementación Curricular · articulado con la Tecnicatura en Programación (UTN)',
     edu1_subjects:'Materias: Business Intelligence · Data Mining · Sistemas Expertos · Árboles de Decisión · Storytelling con datos · Power BI · Estadística aplicada · Bases de datos avanzadas',
     edu2_year:'2024 · En curso', edu2_title:'Idioma Inglés — Nivel 5',
     edu3_year:'2022 – 2024 · Graduado', edu3_title:'Tecnicatura Universitaria en Programación',
     edu4_year:'2015 – 2019 · No concluida', edu4_title:'Licenciatura en Geografía',
-    cert0_title:'Habilidades Blandas: Comunicación', cert1_title:'Desarrollo de APIs con SpringBoot', cert2_title:'Google Cloud Computing & Digital Leader', cert3_title:'Programación en JavaScript', cert4_title:'Diplomatura en Programación Web FullStack', cert5_title:'Spring Security',
+    cert0_title:'Habilidades Blandas: Comunicación', cert1_title:'Desarrollo de APIs con SpringBoot', cert2_title:'Google Cloud Computing Foundations: Cloud Computing Fundamentals', cert3_title:'Programación en JavaScript', cert4_title:'Diplomatura en Programación Web FullStack', cert5_title:'Spring Security',
     cert5_sub: 'TodoCode Academy · SpringBoot · Seguridad con Spring Security',
     cert0_sub: 'Academia Comunica de Mai Pistinari - Storytelling & Comunicación',
     cert1_sub: 'TodoCode Academy · Backend & APIs',
-    cert2_sub: 'Google Cloud Skills Boost · Infraestructura y Fundamentos Cloud',
+    cert2_sub: 'Google Skills · Insignia de curso con laboratorios prácticos',
     cert3_sub: 'Academia BA Emprende Digital · Fundamentos de JavaScript',
     cert4_sub: 'Universidad Tecnológica Nacional (UTN) · HTML, CSS, Bootstrap & PHP',
-    exp_title:'Responsable de Flota & Gestión Operativa', exp_sub:'Transporte Privado — Conductor & Gestión de Flota', exp_years:'2014 – Actualidad · +10 años',
-    exp_col1:'Conducción & Operaciones', exp_col2:'Administración & Análisis',
-    exp_op1:'Conducción de taxi en CABA con manejo activo de la relación con clientes',
-    exp_op2:'Coordinación y supervisión de flota de vehículos y conductores',
-    exp_op3:'Gestión de rutas, turnos y disponibilidad operativa diaria',
-    exp_op4:'Control de mantenimiento preventivo y correctivo de unidades',
-    exp_adm1:'Control de ingresos, egresos y análisis de rentabilidad con métricas operativas',
-    exp_adm2:'Gestión de documentación legal y habilitaciones vehiculares',
-    exp_adm3:'Negociación con proveedores y relaciones con clientes clave',
-    exp_adm4:'Seguimiento de KPIs operativos con Excel para optimización de rentabilidad',
-    exp_soft:'Habilidades transversales',
-    sk_s1:'Liderazgo', sk_s2:'Decisiones bajo presión', sk_s3:'Resolución de conflictos', sk_s4:'Negociación', sk_s5:'Planificación estratégica', sk_s6:'Trabajo autónomo',
-    f_email:'Email', f_name:'Nombre', f_subject:'Asunto', f_message:'Mensaje', f_send:'Enviar mensaje',
-    ph_email:'tu@email.com', ph_name:'Tu nombre', ph_subject:'¿De qué querés hablar?', ph_message:'Escribí tu mensaje acá...',
-    toast_copied:'✅ Email copiado', form_ok:'¡Mensaje enviado! Te respondo pronto.',
-    form_err:'Algo salió mal. Intentá de nuevo o escribime a briansablich@gmail.com', contact_or:'O escribime directo a',
+    exp_title:'Conductor Independiente — Transporte de Pasajeros', exp_sub:'Taxi · CABA · Trabajo autónomo', exp_years:'2014 – Actualidad · +10 años',
+    exp_col1:'Operación', exp_col2:'Administración & Datos',
+    exp_op1:'Atención a pasajeros y organización diaria de turnos, recorridos y disponibilidad',
+    exp_op2:'Coordinación ocasional de viajes derivados a otros conductores',
+    exp_op3:'Planificación del mantenimiento preventivo y correctivo de la unidad',
+    exp_op4:'Gestión de documentación legal y habilitaciones del vehículo',
+    exp_adm1:'Registro de ingresos y gastos para controlar la rentabilidad de la actividad',
+    exp_adm2:'Seguimiento de métricas operativas en Excel para decidir horarios y reducir costos',
+    exp_note:'Sostuve este trabajo en paralelo a mi formación: completé la Tecnicatura en Programación (UTN) y la Licenciatura en Ciencia de Datos (UNICABA) mientras trabajaba.',
+    c_mail:'Enviar email', c_copy:'Copiar email',
+    toast_copied:'✅ Email copiado',
   },
   en:{
     nav_perfil:'Profile', nav_skills:'Skills', nav_projects:'Projects', nav_education:'Education', nav_exp:'Experience', nav_contact:'Contact',
     hero_greeting:"Hi! 👋 I'm", hero_title:'Data Scientist & Backend Developer', hero_location:'📍 Buenos Aires, Argentina', hero_cv:'View CV',
-    grad_badge:'🎓 B.Sc. Data Science · Graduating Dec. 2026', grad_soon:'🎓 Graduating Dec. 2026',
-    s_profile:'Professional Profile', s_skills:'Technical Skills', s_projects:'Featured Projects', s_education:'Education & Certifications', s_certs:'Courses & Certifications', s_exp:'Experience', s_contact:"Let's Talk?",
-    contact_sub:'Open to job proposals, collaborations and feedback. Write me!',
+    grad_badge:"🎓 Bachelor's in Data Science · Graduated Dec. 2026", grad_soon:'🎓 Graduated Dec. 2026',
+    s_profile:'Professional Profile', s_skills:'Technical Skills', s_projects:'Featured Projects', s_education:'Education & Certifications', s_certs:'Courses & Certifications', s_exp:'Experience', s_contact:"Let's talk",
+    contact_sub:"I'm open to job opportunities. Reach out by email or LinkedIn and I'll get back to you shortly.",
     sk_data:'Data Science & Analytics', sk_db:'Databases', sk_backend:'Backend Development', sk_devops:'Tools & Platforms',
     chip_path:'Journey', chip_change:'Shift', chip_goal:'Goal', chip_about:'About me',
-    profile_p1:"I'm <strong>Brian Sablich</strong>, from Buenos Aires, Argentina. About to graduate as a <strong>Bachelor in Data Science (UNICABA, Dec. 2026)</strong>, with a solid technical background in Programming (UTN). My profile integrates data analysis, predictive modeling and strategic visualization with backend development skills, allowing me to address business problems from both the data logic and the system architecture.",
+    profile_p1:"I'm <strong>Brian Sablich</strong>, from Buenos Aires, Argentina. <strong>Bachelor's degree in Data Science (UNICABA, Dec. 2026)</strong> and University Technician in Programming (UTN). My profile integrates data analysis, predictive modeling and strategic visualization with backend development skills, allowing me to address business problems from both the data logic and the system architecture.",
     profile_p2:'Trained in <strong>Business Intelligence, Data Mining, Expert Systems, Decision Trees and Data Storytelling</strong>. With hands-on experience in Python, SQL and ETL pipelines, and backend development skills with Java and Spring Boot.',
     profile_p3:'My career started in Geography (UBA), where I developed analytical thinking and judgment. Programming changed everything: what began as curiosity became a profession. Today I merge my analytical background with my technical present, committed to continuous improvement.',
     panel_camino:'My journey began in the Geography degree at UBA. During those years, I developed an analytical view of the environment and acquired the discipline needed for academic study. However, my search for more dynamic and technical solutions led me to discover a new horizon.',
@@ -722,34 +686,29 @@ const i18n = {
     p3_title:'Transport Management System', team3:'Team · 3 people', p3_b1:'Logistics centralization for transport agencies: fleets, clients and trips', p3_b2:'Security roles for admins and drivers with referential integrity in SQL Server', p3_b3:'Georeferenced route visualization and real-time task tracking',
     p6_title:'Personal Portfolio', individual:'Individual', p6_b1:'End-to-end digital presence built with HTML, CSS and JavaScript', p6_b2:'Deployed on Vercel with DNS configuration for a custom domain', p6_b3:'Full migration and redesign to Tailwind CSS — current version',
     btn_repo:'View repository', btn_colab:'Open in Google Colab',
-    edu1_year:'2025 – Dec. 2026 · Ongoing · Final semester', edu1_title:"Bachelor's in Data Science",
+    edu1_year:'2025 – 2026 · Graduated · Diploma in process', edu1_title:"Bachelor's in Data Science", edu1_type:'Degree completion program · builds on the University Technical Degree in Programming (UTN)',
     edu1_subjects:'Subjects: Business Intelligence · Data Mining · Expert Systems · Decision Trees · Data Storytelling · Power BI · Applied Statistics · Advanced Databases',
     edu2_year:'2024 · Ongoing', edu2_title:'English — Level 5',
     edu3_year:'2022 – 2024 · Graduate', edu3_title:'University Technical Degree in Programming',
     edu4_year:'2015 – 2019 · Not completed', edu4_title:"Bachelor's in Geography",
-    cert0_title:'Storytelling & comunication', cert1_title:'API Development with SpringBoot', cert2_title:'Google Cloud Computing & Digital Leader', cert3_title:'JavaScript Programming', cert4_title:'FullStack Web Programming Diploma', cert5_title: 'Spring Security',
+    cert0_title:'Storytelling & comunication', cert1_title:'API Development with SpringBoot', cert2_title:'Google Cloud Computing Foundations: Cloud Computing Fundamentals', cert3_title:'JavaScript Programming', cert4_title:'FullStack Web Programming Diploma', cert5_title: 'Spring Security',
     cert5_sub: 'TodoCode Academy · SpringBoot · Security with Spring Security',
     cert0_sub: 'Academia Comunica by Mai Pistinari · Storytelling & Communication',
     cert1_sub: 'TodoCode Academy · Backend & APIs',
-    cert2_sub: 'Google Cloud Skills Boost · Cloud Infrastructure & Fundamentals',
+    cert2_sub: 'Google Skills · Course badge with hands-on labs',
     cert3_sub: 'Academia BA Emprende Digital · JavaScript Fundamentals',
     cert4_sub: 'Universidad Tecnológica Nacional (UTN) · HTML, CSS, Bootstrap & PHP',
-    exp_title:'Fleet Manager & Operations Lead', exp_sub:'Private Transport — Taxi Driver & Fleet Management', exp_years:'2014 – Present · 10+ years',
-    exp_col1:'Driving & Operations', exp_col2:'Administration & Analytics',
-    exp_op1:'Taxi driving in Buenos Aires with active customer relationship management',
-    exp_op2:'Coordination and supervision of vehicle fleet and drivers',
-    exp_op3:'Route, shift and daily availability management',
-    exp_op4:'Preventive and corrective vehicle maintenance tracking',
-    exp_adm1:'Income, expense control and profitability analysis with operational metrics',
-    exp_adm2:'Legal documentation and vehicle license management',
-    exp_adm3:'Supplier negotiation and key client relationships',
-    exp_adm4:'Operational KPI tracking with Excel for profitability optimization',
-    exp_soft:'Transferable skills',
-    sk_s1:'Leadership', sk_s2:'Decisions under pressure', sk_s3:'Conflict resolution', sk_s4:'Negotiation', sk_s5:'Strategic planning', sk_s6:'Autonomous work',
-    f_email:'Email', f_name:'Name', f_subject:'Subject', f_message:'Message', f_send:'Send message',
-    ph_email:'your@email.com', ph_name:'Your name', ph_subject:'What would you like to talk about?', ph_message:'Write your message here...',
-    toast_copied:'✅ Email copied', form_ok:"Message sent! I'll get back to you soon.",
-    form_err:'Something went wrong. Try again or email me at briansablich@gmail.com', contact_or:'Or email me directly at',
+    exp_title:'Independent Driver — Passenger Transport', exp_sub:'Taxi · Buenos Aires · Self-employed', exp_years:'2014 – Present · 10+ years',
+    exp_col1:'Operations', exp_col2:'Administration & Data',
+    exp_op1:'Customer service and daily planning of shifts, routes and availability',
+    exp_op2:'Occasional coordination of trips handed off to other drivers',
+    exp_op3:'Planning of preventive and corrective vehicle maintenance',
+    exp_op4:'Management of legal documentation and vehicle licenses',
+    exp_adm1:'Income and expense tracking to monitor the profitability of the business',
+    exp_adm2:'Tracking operational metrics in Excel to choose working hours and cut costs',
+    exp_note:'I kept this job while studying: I completed the University Technical Degree in Programming (UTN) and the Bachelor\'s in Data Science (UNICABA) while working.',
+    c_mail:'Send email', c_copy:'Copy email',
+    toast_copied:'✅ Email copied',
   }
 };
 
@@ -811,25 +770,6 @@ document.getElementById('sidebarCopy').addEventListener('click',copyEmail);
 document.getElementById('footerCopy').addEventListener('click',copyEmail);
 document.getElementById('copyEmailForm').addEventListener('click',copyEmail);
 
-// EmailJS form
-const EMAILJS_SERVICE='YOUR_SERVICE_ID', EMAILJS_TEMPLATE='YOUR_TEMPLATE_ID';
-document.getElementById('sendBtn').addEventListener('click',async()=>{
-  const email=document.getElementById('f_email').value.trim(), name=document.getElementById('f_name').value.trim(),
-        subject=document.getElementById('f_subject').value.trim(), message=document.getElementById('f_message').value.trim();
-  if(!email||!name||!subject||!message){ document.getElementById('f_email').reportValidity(); return; }
-  const btn=document.getElementById('sendBtn');
-  btn.disabled=true;
-  btn.innerHTML='<svg class="animate-spin" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="white" stroke-width="4"/><path class="opacity-75" fill="white" d="M4 12a8 8 0 018-8v8z"/></svg> Enviando...';
-  try{
-    await emailjs.send(EMAILJS_SERVICE,EMAILJS_TEMPLATE,{from_name:name,from_email:email,subject,message});
-    document.getElementById('contactForm').style.opacity='0.3';
-    document.getElementById('contactForm').style.pointerEvents='none';
-    document.getElementById('formSuccess').classList.add('show');
-  }catch(err){
-    document.getElementById('formError').classList.add('show');
-    btn.disabled=false; btn.innerHTML=i18n[currentLang].f_send;
-  }
-});
 </script>
 </body>
 </html>
