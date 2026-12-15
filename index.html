@@ -156,7 +156,7 @@
         <div class="mt-3 flex flex-wrap items-center gap-2">
           <span class="inline-flex items-center gap-1.5 bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 text-xs font-semibold px-3 py-1 rounded-full">
             <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block animate-pulse"></span>
-            <span data-i18n="hero_avail">Disponible para trabajar · Remoto o híbrido</span>
+            <span data-i18n="hero_avail">Disponible para trabajar · Presencial, híbrido o remoto</span>
           </span>
           <span class="grad-badge" data-i18n="grad_badge">🎓 Lic. en Ciencia de Datos · Egresado dic. 2026</span>
         </div>
@@ -270,7 +270,7 @@
           <span class="shrink-0 bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 text-xs font-semibold px-2.5 py-1 rounded-full" data-i18n="p5_badge">Proyecto real · En desarrollo</span>
         </div>
         <ul class="text-sm text-violet-800 dark:text-violet-300 space-y-1.5 mb-4">
-          <li class="flex gap-2"><span class="text-violet-400 mt-0.5">▸</span><span data-i18n="p5_b1">Backend para gestionar los viajes de múltiples empresas clientes (principalmente clínicas de salud) y viajes particulares</span></li>
+          <li class="flex gap-2"><span class="text-violet-400 mt-0.5">▸</span><span data-i18n="p5_b1">Backend para gestionar los viajes de múltiples empresas clientes y viajes particulares</span></li>
           <li class="flex gap-2"><span class="text-violet-400 mt-0.5">▸</span><span data-i18n="p5_b2">Modelado de viajes, choferes, vehículos, clientes, facturas asociadas y comisiones</span></li>
           <li class="flex gap-2"><span class="text-violet-400 mt-0.5">▸</span><span data-i18n="p5_b3">Autenticación con JWT y control de acceso por roles de usuario</span></li>
           <li class="flex gap-2"><span class="text-violet-400 mt-0.5">▸</span><span data-i18n="p5_b4">Desarrollo asistido por IA (Claude Code), con diseño, revisión y decisiones de arquitectura propias</span></li>
@@ -609,7 +609,7 @@
 const i18n = {
   es:{
     nav_perfil:'Perfil', nav_skills:'Habilidades', nav_projects:'Proyectos', nav_education:'Formación', nav_exp:'Experiencia', nav_contact:'Contacto',
-    hero_greeting:'¡Hola! 👋 Soy', hero_title:'Data Analyst & BI · Desarrollador Backend Java', hero_location:'📍 Buenos Aires, Argentina', hero_avail:'Disponible para trabajar · Remoto o híbrido', hero_cv:'Ver CV',
+    hero_greeting:'¡Hola! 👋 Soy', hero_title:'Data Analyst & BI · Desarrollador Backend Java', hero_location:'📍 Buenos Aires, Argentina', hero_avail:'Disponible para trabajar · Presencial, híbrido o remoto', hero_cv:'Ver CV',
     grad_badge:'🎓 Lic. en Ciencia de Datos · Egresado dic. 2026', grad_soon:'🎓 Egresado dic. 2026',
     s_profile:'Perfil Profesional', s_skills:'Habilidades Técnicas', s_projects:'Proyectos Destacados', s_education:'Educación & Certificaciones', s_certs:'Cursos & Certificaciones', s_exp:'Experiencia', s_contact:'¿Hablamos?',
     contact_sub:'Estoy abierto a propuestas laborales. Escribime por email o LinkedIn y te respondo a la brevedad.',
@@ -624,9 +624,8 @@ const i18n = {
     panel_sobremi:"Fuera de la terminal, soy un apasionado de los gatos y la cultura gaming. Mi curiosidad me lleva a desarmar y armar PCs o incursionar en la mecánica. En la cancha, me encontrás jugando de 5 o de interior, siempre con la misma entrega que le pongo a un proyecto. Hincha de San Lorenzo y fiel oyente del rock de los 60' y 70'.",
     p0_title:'Análisis de Mercado Inmobiliario CABA', p0_b1:'Pipelines ETL sobre datasets abiertos de Kaggle, transporte público, población y delitos de CABA', p0_b2:'Construcción de KPIs, dashboards interactivos y hallazgos de insights accionables en Power BI', p0_b3:'Análisis exploratorio multivariable para identificar correlaciones entre precio, acceso y seguridad',
     p4_title:'Análisis de Políticas de Género en Argentina', p4_b1:'Pipeline ETL automatizado en Google Colab para limpieza de datos CSV/Excel segmentados por provincia', p4_b2:'Análisis exploratorio con Pandas y Matplotlib para identificar disparidades regionales', p4_b3:'Visualización estratégica de indicadores en Power BI con Power Query',
-    p5_title:'Sistema de Gestión de Traslados', p5_badge:'Proyecto real · En desarrollo', p5_b1:'Backend para gestionar los viajes de múltiples empresas clientes (principalmente clínicas de salud) y viajes particulares', p5_b2:'Modelado de viajes, choferes, vehículos, clientes, facturas asociadas y comisiones', p5_b3:'Autenticación con JWT y control de acceso por roles de usuario', p5_b4:'Desarrollo asistido por IA (Claude Code), con diseño, revisión y decisiones de arquitectura propias', p5_private:'Código privado: va a producción. Puedo mostrarlo en una entrevista.',
+    p5_title:'Sistema de Gestión de Traslados', p5_badge:'Proyecto real · En desarrollo', p5_b1:'Backend para gestionar los viajes de múltiples empresas clientes y viajes particulares', p5_b2:'Modelado de viajes, choferes, vehículos, clientes, facturas asociadas y comisiones', p5_b3:'Autenticación con JWT y control de acceso por roles de usuario', p5_b4:'Desarrollo asistido por IA (Claude Code), con diseño, revisión y decisiones de arquitectura propias', p5_private:'Código privado: va a producción. Puedo mostrarlo en una entrevista.',
     p1_title:'Clínica Veterinaria', p1_b1:'API REST con Spring Boot para la gestión de pacientes y consultas', p1_b2:'Persistencia con Hibernate / JPA sobre MySQL y aplicación contenerizada con Docker', p1_b3:'Endpoints probados con Postman y frontend en Angular que consume la API',
-    p2_title:'Sistema Bancario', team5:'Equipo · 5 personas', p2_b1:'Arquitectura bancaria simulada con Java Servlets, enfocada en integridad transaccional', p2_b2:'Modelo MySQL con triggers, restricciones y validaciones a nivel de base de datos', p2_b3:'Sistema ABM de clientes con filtrado avanzado y cumplimiento de reglas de negocio',
     p3_title:'Sistema de Gestión de Transporte', team3:'Full-stack colaborativo · Equipo de 3', p3_b1:'Centralización logística de agencias de transporte: flotas, clientes y viajes', p3_b2:'Roles de seguridad para administradores y choferes con integridad referencial en SQL Server', p3_b3:'Visualización de rutas georreferenciadas',
     btn_repo:'Ver repositorio', btn_colab:'Ver en Google Colab', btn_backend:'Repo backend', btn_frontend:'Repo frontend',
     edu1_year:'2025 – 2026 · Egresado · Título en trámite', edu1_title:'Licenciatura en Ciencia de Datos', edu1_type:'Ciclo de Complementación Curricular · articulado con la Tecnicatura en Programación (UTN)',
@@ -653,7 +652,7 @@ const i18n = {
   },
   en:{
     nav_perfil:'Profile', nav_skills:'Skills', nav_projects:'Projects', nav_education:'Education', nav_exp:'Experience', nav_contact:'Contact',
-    hero_greeting:"Hi! 👋 I'm", hero_title:'Data Analyst & BI · Java Backend Developer', hero_location:'📍 Buenos Aires, Argentina', hero_avail:'Open to work · Remote or hybrid', hero_cv:'View CV',
+    hero_greeting:"Hi! 👋 I'm", hero_title:'Data Analyst & BI · Java Backend Developer', hero_location:'📍 Buenos Aires, Argentina', hero_avail:'Open to work · On-site, hybrid or remote', hero_cv:'View CV',
     grad_badge:"🎓 Bachelor's in Data Science · Graduated Dec. 2026", grad_soon:'🎓 Graduated Dec. 2026',
     s_profile:'Professional Profile', s_skills:'Technical Skills', s_projects:'Featured Projects', s_education:'Education & Certifications', s_certs:'Courses & Certifications', s_exp:'Experience', s_contact:"Let's talk",
     contact_sub:"I'm open to job opportunities. Reach out by email or LinkedIn and I'll get back to you shortly.",
@@ -668,9 +667,8 @@ const i18n = {
     panel_sobremi:"Away from the terminal, I'm passionate about cats and gaming culture. My curiosity drives me to build and repair PCs or tinker with mechanics. On the pitch, you'll find me playing midfield with the same dedication I bring to every project. San Lorenzo fan and devoted listener of 60s and 70s rock.",
     p0_title:'Real Estate Market Analysis — Buenos Aires', p0_b1:'ETL pipelines on open datasets from Kaggle, public transport, population and crime data for CABA', p0_b2:'KPI construction, interactive dashboards and actionable insights in Power BI', p0_b3:'Multivariate exploratory analysis to identify correlations between price, access and safety',
     p4_title:'Gender Policy Analysis in Argentina', p4_b1:'Automated ETL pipeline in Google Colab for cleaning CSV/Excel data segmented by province', p4_b2:'Exploratory analysis with Pandas and Matplotlib to identify regional disparities', p4_b3:'Strategic indicator visualization in Power BI with Power Query',
-    p5_title:'Trip Management System', p5_badge:'Real project · In progress', p5_b1:'Backend to manage trips for multiple client companies (mostly healthcare clinics) and private rides', p5_b2:'Data model for trips, drivers, vehicles, clients, related invoices and commissions', p5_b3:'JWT authentication and role-based access control', p5_b4:'AI-assisted development (Claude Code), with my own design, code review and architecture decisions', p5_private:'Private code: headed to production. Happy to walk through it in an interview.',
+    p5_title:'Trip Management System', p5_badge:'Real project · In progress', p5_b1:'Backend to manage trips for multiple client companies and private rides', p5_b2:'Data model for trips, drivers, vehicles, clients, related invoices and commissions', p5_b3:'JWT authentication and role-based access control', p5_b4:'AI-assisted development (Claude Code), with my own design, code review and architecture decisions', p5_private:'Private code: headed to production. Happy to walk through it in an interview.',
     p1_title:'Veterinary Clinic', p1_b1:'Spring Boot REST API for managing patients and appointments', p1_b2:'Persistence with Hibernate / JPA on MySQL, containerized with Docker', p1_b3:'Endpoints tested with Postman and an Angular frontend consuming the API',
-    p2_title:'Banking System', team5:'Team · 5 people', p2_b1:'Simulated banking architecture with Java Servlets, focused on transactional integrity', p2_b2:'MySQL model with triggers, constraints and database-level validations', p2_b3:'Customer ABM system with advanced filtering and business rules enforcement',
     p3_title:'Transport Management System', team3:'Collaborative full-stack · Team of 3', p3_b1:'Logistics centralization for transport agencies: fleets, clients and trips', p3_b2:'Security roles for admins and drivers with referential integrity in SQL Server', p3_b3:'Georeferenced route visualization',
     btn_repo:'View repository', btn_colab:'Open in Google Colab', btn_backend:'Backend repo', btn_frontend:'Frontend repo',
     edu1_year:'2025 – 2026 · Graduated · Diploma in process', edu1_title:"Bachelor's in Data Science", edu1_type:'Degree completion program · builds on the University Technical Degree in Programming (UTN)',
