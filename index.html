@@ -361,11 +361,15 @@
           <span class="shrink-0 bg-violet-50 dark:bg-violet-900/40 text-violet-600 dark:text-violet-400 text-xs font-semibold px-2.5 py-1 rounded-full">Backend</span>
         </div>
         <ul class="text-sm text-violet-800 dark:text-violet-300 space-y-1.5 mb-4">
-          <li class="flex gap-2"><span class="text-violet-400 mt-0.5">▸</span><span data-i18n="p1_b1">API REST con Spring Boot para gestionar dueños y mascotas, con relación uno a muchos y DTOs</span></li>
+          <li class="flex gap-2"><span class="text-violet-400 mt-0.5">▸</span><span data-i18n="p1_b1">API REST con Spring Boot para gestionar dueños y mascotas: DTOs, validaciones, manejo de errores, Swagger y tests de integración</span></li>
           <li class="flex gap-2"><span class="text-violet-400 mt-0.5">▸</span><span data-i18n="p1_b2">Persistencia con Hibernate / JPA sobre MySQL y aplicación contenerizada con Docker</span></li>
-          <li class="flex gap-2"><span class="text-violet-400 mt-0.5">▸</span><span data-i18n="p1_b3">Endpoints probados con Postman y frontend en Angular (en desarrollo) que consume la API</span></li>
+          <li class="flex gap-2"><span class="text-violet-400 mt-0.5">▸</span><span data-i18n="p1_b3">Frontend en Angular y demo pública desplegada en Render y Vercel, con datos ficticios</span></li>
         </ul>
         <div class="flex flex-wrap gap-2">
+          <a href="https://clinica-veterinaria-front.vercel.app" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-semibold bg-violet-600 hover:bg-violet-700 text-white px-4 py-1.5 rounded-full transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"/><path d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"/></svg>
+            <span data-i18n="btn_demo">Ver demo</span>
+          </a>
           <a href="https://github.com/briansablich/clinicaVeterinaria" target="_blank" class="inline-flex items-center gap-2 text-sm font-semibold text-violet-600 dark:text-violet-300 hover:text-violet-800 dark:hover:text-white border border-violet-200 dark:border-violet-700 hover:border-violet-400 px-4 py-1.5 rounded-full transition-colors bg-violet-50 dark:bg-violet-900/40 hover:bg-violet-100 dark:hover:bg-violet-800/60">
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>
             <span data-i18n="btn_backend">Repo backend</span>
@@ -728,9 +732,9 @@ const i18n = {
     team_data:"Trabajo grupal · Python",
     insights:"Hallazgos",
     p0_title:'Inversión Inmobiliaria en CABA', p4_title:'Políticas de Género y Empleo por Provincia',
-    p1_title:'Clínica Veterinaria', p1_b1:'API REST con Spring Boot para gestionar dueños y mascotas, con relación uno a muchos y DTOs', p1_b2:'Persistencia con Hibernate / JPA sobre MySQL y aplicación contenerizada con Docker', p1_b3:'Endpoints probados con Postman y frontend en Angular (en desarrollo) que consume la API',
+    p1_title:'Clínica Veterinaria', p1_b1:'API REST con Spring Boot para gestionar dueños y mascotas: DTOs, validaciones, manejo de errores, Swagger y tests de integración', p1_b2:'Persistencia con Hibernate / JPA sobre MySQL y aplicación contenerizada con Docker', p1_b3:'Frontend en Angular y demo pública desplegada en Render y Vercel, con datos ficticios',
     p3_title:'Sistema de Gestión de Transporte', team3:'Full-stack colaborativo · Equipo de 3', p3_b1:'Centralización logística de agencias de transporte: flotas, clientes y viajes', p3_b2:'Roles de seguridad para administradores y choferes con integridad referencial en SQL Server', p3_b3:'Visualización de rutas georreferenciadas',
-    btn_repo:'Ver repositorio', btn_folder:'Ver carpeta', btn_colab:'Ver en Google Colab', btn_backend:'Repo backend', btn_frontend:'Repo frontend',
+    btn_repo:'Ver repositorio', btn_folder:'Ver carpeta', btn_colab:'Ver en Google Colab', btn_backend:'Repo backend', btn_frontend:'Repo frontend', btn_demo:'Ver demo',
     edu1_year:'2025 – 2026 · Egresado · Título en trámite', edu1_title:'Licenciatura en Ciencia de Datos', edu1_type:'Ciclo de Complementación Curricular · articulado con la Tecnicatura en Programación (UTN)',
     edu1_subjects:'Materias: Business Intelligence · Data Mining · Sistemas Expertos · Árboles de Decisión · Storytelling con datos · Power BI · Estadística aplicada · Bases de datos avanzadas',
     edu3_year:'2022 – 2024 · Graduado', edu3_title:'Tecnicatura Universitaria en Programación',
@@ -791,9 +795,9 @@ const i18n = {
     team_data:"Group project · Python",
     insights:"Key findings",
     p0_title:'Real Estate Investment in Buenos Aires', p4_title:'Gender Policies and Employment by Province',
-    p1_title:'Veterinary Clinic', p1_b1:'Spring Boot REST API to manage pet owners and pets, with a one-to-many relationship and DTOs', p1_b2:'Persistence with Hibernate / JPA on MySQL, containerized with Docker', p1_b3:'Endpoints tested with Postman and an Angular frontend (in progress) consuming the API',
+    p1_title:'Veterinary Clinic', p1_b1:'Spring Boot REST API to manage pet owners and pets: DTOs, validation, error handling, Swagger and integration tests', p1_b2:'Persistence with Hibernate / JPA on MySQL, containerized with Docker', p1_b3:'Angular frontend and a public demo deployed on Render and Vercel, with fictitious data',
     p3_title:'Transport Management System', team3:'Collaborative full-stack · Team of 3', p3_b1:'Logistics centralization for transport agencies: fleets, clients and trips', p3_b2:'Security roles for admins and drivers with referential integrity in SQL Server', p3_b3:'Georeferenced route visualization',
-    btn_repo:'View repository', btn_folder:'View folder', btn_colab:'Open in Google Colab', btn_backend:'Backend repo', btn_frontend:'Frontend repo',
+    btn_repo:'View repository', btn_folder:'View folder', btn_colab:'Open in Google Colab', btn_backend:'Backend repo', btn_frontend:'Frontend repo', btn_demo:'Live demo',
     edu1_year:'2025 – 2026 · Graduated · Diploma in process', edu1_title:"Bachelor's in Data Science", edu1_type:'Degree completion program · builds on the University Technical Degree in Programming (UTN)',
     edu1_subjects:'Subjects: Business Intelligence · Data Mining · Expert Systems · Decision Trees · Data Storytelling · Power BI · Applied Statistics · Advanced Databases',
     edu3_year:'2022 – 2024 · Graduate', edu3_title:'University Technical Degree in Programming',
